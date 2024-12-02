@@ -1,5 +1,3 @@
-# Attach Profile Endpoint
-
 ## `POST /api/v2/auth/profile`
 
 Attach a profile to the `created account`, with an **access token**, this will return an `profile id` that can be used to create an profile on the **API Core**, thus attaching it to the `chosen account`. 
