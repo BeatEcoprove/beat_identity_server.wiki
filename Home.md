@@ -13,6 +13,6 @@ Documentation:
 - [`http://localhost:3000/api/v2/auth/login`](https://github.com/BeatEcoprove/beat_identity_server/wiki/Login-Endpoint)
 - [`http://localhost:3000/api/v2/auth/refresh-token?param=<profile-id>`](https://github.com/BeatEcoprove/beat_identity_server/wiki/Refresh-Tokens-Endpoint)
 - [`http://localhost:3000/api/v2/auth/reset-password`](https://github.com/BeatEcoprove/beat_identity_server/wiki/Reset-Password-Endpoint)
-- `http://localhost:3000/api/v2/auth/token`
+- [`http://localhost:3000/api/v2/auth/token`](https://github.com/BeatEcoprove/beat_identity_server/wiki/Token-Endpoint)
 
 Plus, follow this instructions to view the full documentation of each endpoint.
