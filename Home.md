@@ -6,7 +6,7 @@ All available API endpoints are documented in `swagger` located in http://localh
 
 Documentation:
 
-- [`http://localhost:3000/api/v2/auth/profile`](https://github.com/BeatEcoprove/beat_identity_server/wiki/Attach-Profile-Endpoint)
+- [`http://localhost:3000/api/v2/auth/sign-up`](https://github.com/BeatEcoprove/beat_identity_server/wiki/Sign-Up-Endpoint)
 - [`http://localhost:3000/api/v2/auth/profile`](https://github.com/BeatEcoprove/beat_identity_server/wiki/Attach-Profile-Endpoint)
 - `http://localhost:3000//api/v2/check-field?email=<email> `
 - `http://localhost:3000/api/v2/auth/forgot-password`
