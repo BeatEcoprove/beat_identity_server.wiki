@@ -1,5 +1,3 @@
-# Check Field Endpoint
-
 ## `GET /api/v2/check-field?email=<email>`
 
 Checks if the email is not already registered on the platform.
