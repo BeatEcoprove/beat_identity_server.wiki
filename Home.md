@@ -10,7 +10,7 @@ Documentation:
 - [`http://localhost:3000/api/v2/auth/profile`](https://github.com/BeatEcoprove/beat_identity_server/wiki/Attach-Profile-Endpoint)
 - [`http://localhost:3000//api/v2/check-field?email=<email>`](https://github.com/BeatEcoprove/beat_identity_server/wiki/Check-Filed-Endpoint)
 - [`http://localhost:3000/api/v2/auth/forgot-password`](https://github.com/BeatEcoprove/beat_identity_server/wiki/Forgot-Password-Endpoint)
-- `http://localhost:3000/api/v2/auth/login`
+- [`http://localhost:3000/api/v2/auth/login`](https://github.com/BeatEcoprove/beat_identity_server/wiki/Login-Endpoint)
 - `http://localhost:3000/api/v2/auth/refresh-token?param=<profile-id>`
 - `http://localhost:3000/api/v2/auth/reset-password`
 - `http://localhost:3000/api/v2/auth/token`
