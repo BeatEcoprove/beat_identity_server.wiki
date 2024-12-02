@@ -1,5 +1,3 @@
-# Sign Up Endpoint
-
 ## `POST /api/v2/auth/sign-up`
 
 Register an access key to obtain a `profileId`, which allows you to create a profile on the platform.
